@@ -1,0 +1,45 @@
+<Window x:Class="VariedadesPatricia.Presentation.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Variedades Patricia - Sistema POS" Height="720" Width="1280"
+        WindowStartupLocation="CenterScreen">
+    
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <!-- Sidebar -->
+            <ColumnDefinition Width="250"/>
+            <!-- Content -->
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar Background -->
+        <Border Grid.Column="0" Background="#1E293B">
+            <StackPanel Margin="0,20,0,0">
+                <TextBlock Text="Variedades Patricia" 
+                           Foreground="White" 
+                           FontSize="20" 
+                           FontWeight="Bold" 
+                           HorizontalAlignment="Center" 
+                           Margin="0,0,0,30"/>
+                
+                <!-- Navegación -->
+                <Button Content="Dashboard" 
+                        Command="{Binding NavigateToDashboardCommand}" 
+                        Foreground="White" 
+                        Background="Transparent" 
+                        BorderThickness="0" 
+                        Height="40" 
+                        FontSize="16" 
+                        HorizontalAlignment="Stretch"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Dynamic Content Area -->
+        <Border Grid.Column="1" Background="#F5F7FB">
+            <ContentControl Content="{Binding CurrentView}" Margin="20"/>
+        </Border>
+    </Grid>
+</Window>

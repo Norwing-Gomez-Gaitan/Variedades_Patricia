@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:vm="clr-namespace:VariedadesPatricia.Presentation.ViewModels"
+                    xmlns:v="clr-namespace:VariedadesPatricia.Presentation.Views">
+
+    <DataTemplate DataType="{x:Type vm:DashboardViewModel}">
+        <v:DashboardView />
+    </DataTemplate>
+
+    <!-- Agregaremos más DataTemplates aquí a medida que se añadan nuevos módulos -->
+
+</ResourceDictionary>

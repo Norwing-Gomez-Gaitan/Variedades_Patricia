@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Compilación
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos locales y secretos
+.env
+appsettings.Local.json

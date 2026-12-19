@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VariedadesPatricia.Application/VariedadesPatricia.Application.csproj" />
+    <Project Path="src/VariedadesPatricia.Domain/VariedadesPatricia.Domain.csproj" />
+    <Project Path="src/VariedadesPatricia.Infrastructure/VariedadesPatricia.Infrastructure.csproj" />
+    <Project Path="src/VariedadesPatricia.Presentation/VariedadesPatricia.Presentation.csproj" />
+  </Folder>
+</Solution>
