@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VariedadesPatricia.Domain\VariedadesPatricia.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\" />
+    <Folder Include="Common\Interfaces\" />
+    <Folder Include="Common\Exceptions\" />
+    <Folder Include="Features\Configuration\Commands\" />
+    <Folder Include="Features\Configuration\DTOs\" />
+    <Folder Include="Features\Configuration\Queries\" />
+    <Folder Include="Features\Catalogs\" />
+    <Folder Include="Features\Roles\" />
+    <Folder Include="Features\Users\" />
+  </ItemGroup>
+
+</Project>

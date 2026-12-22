@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="VariedadesPatricia.Application/VariedadesPatricia.Application.csproj" Id="ad112163-6841-46e3-b15f-818e98014b0b" />
+  <Project Path="VariedadesPatricia.Domain.Tests/VariedadesPatricia.Domain.Tests.csproj" Id="2d85515f-aa72-4484-a077-0caa7418d9f3" />
+  <Project Path="VariedadesPatricia.Domain/VariedadesPatricia.Domain.csproj" Id="65dba0e4-b507-4ed2-a076-3bf084f35ba0" />
+  <Project Path="VariedadesPatricia.Infrastructure/VariedadesPatricia.Infrastructure.csproj" Id="f629920c-a297-4a4f-9784-f73eb54b99b6" />
+  <Project Path="VariedadesPatricia.WPF/VariedadesPatricia.WPF.csproj" />
+</Solution>

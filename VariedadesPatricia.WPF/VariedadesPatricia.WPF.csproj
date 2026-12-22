@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Assets\Fonts\" />
+    <Folder Include="Assets\Icons\" />
+    <Folder Include="Assets\Images\" />
+    <Folder Include="Assets\Logos\" />
+    <Folder Include="Behaviors\" />
+    <Folder Include="Commands\" />
+    <Folder Include="Controls\Buttons\" />
+    <Folder Include="Controls\Inputs\" />
+    <Folder Include="Controls\Cards\" />
+    <Folder Include="Controls\Dialogs\" />
+    <Folder Include="Controls\Navigation\" />
+    <Folder Include="Converters\" />
+    <Folder Include="Extensions\" />
+    <Folder Include="Helpers\" />
+    <Folder Include="Database\" />
+    <Folder Include="ViewModels\Categorias\" />
+    <Folder Include="ViewModels\Inventario\" />
+    <Folder Include="ViewModels\Compras\" />
+    <Folder Include="ViewModels\Clientes\" />
+    <Folder Include="ViewModels\Caja\" />
+    <Folder Include="ViewModels\Configuracion\" />
+    <Folder Include="ViewModels\Roles\" />
+    <Folder Include="ViewModels\Reportes\" />
+    <Folder Include="ViewModels\Usuarios\" />
+    <Folder Include="ViewModels\Ventas\" />
+    <Folder Include="ViewModels\Proveedores\" />
+    <Folder Include="ViewModels\Productos\" />
+    <Folder Include="Views\Caja\" />
+    <Folder Include="Views\Categorias\" />
+    <Folder Include="Views\Clientes\" />
+    <Folder Include="Views\Compras\" />
+    <Folder Include="Views\Configuracion\" />
+    <Folder Include="Views\Inventario\" />
+    <Folder Include="Views\Catalogs\" />
+    <Folder Include="Views\Productos\" />
+    <Folder Include="Views\Proveedores\" />
+    <Folder Include="Views\Reportes\" />
+    <Folder Include="Views\Roles\" />
+    <Folder Include="Views\Usuarios\" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.26">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+
+		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
+		<PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+	</ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VariedadesPatricia.Application\VariedadesPatricia.Application.csproj" />
+    <ProjectReference Include="..\VariedadesPatricia.Infrastructure\VariedadesPatricia.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

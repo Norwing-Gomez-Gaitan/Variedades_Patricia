@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilación .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Pruebas
+TestResults/
+**/TestResults/
+
+# Archivos temporales
+*.cache
+*.log
+
+# Bases de datos locales
+*.db
+*.db-shm
+*.db-wal
